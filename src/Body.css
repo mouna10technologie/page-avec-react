@@ -1,0 +1,19 @@
+.le_h1 {
+  margin-top: 400px;
+  text-align: center;
+  font-size: 3em;
+  font-family: Georgia, "Times New Roman", Times, serif;
+
+  /* Dégradé sur le texte */
+  background: linear-gradient(90deg, #b796b9, #4d04f8, #099ae3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  /* Ombre portée sur la boîte (autour du texte) */
+  box-shadow: 0 4px 10px rgba(77, 4, 248, 0.5);
+
+  /* Ombre légère sur le texte pour donner du relief */
+  text-shadow: 2px 2px 4px rgba(9, 154, 227, 0.6);
+
+  padding: 10px;
+}

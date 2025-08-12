@@ -1,0 +1,26 @@
+.div_nav {
+  width: 100%;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 400px;
+  background-color: aliceblue;
+  background-size: cover;
+  z-index: 7;
+  position: fixed;
+}
+
+img {
+  border-radius: 50%;
+}
+
+ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+li {
+  margin: 5px;
+  padding: 5px;
+}

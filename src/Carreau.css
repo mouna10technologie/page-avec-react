@@ -1,0 +1,11 @@
+.div_Carreau {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  text-align: center;
+  color-interpolation-filters: #92bfe9;
+  box-shadow: 3px 5px;
+}

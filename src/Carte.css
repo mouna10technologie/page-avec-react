@@ -1,0 +1,8 @@
+.div_Carte {
+  width: 400px;
+  height: 450px;
+  border-style: outset;
+  text-align: center;
+  margin: 20px;
+  padding: 10px;
+}
